@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wings-cafe/static/css/main.179076f8.css",
+    "main.js": "/wings-cafe/static/js/main.bbbaf237.js",
+    "static/js/453.670e15c7.chunk.js": "/wings-cafe/static/js/453.670e15c7.chunk.js",
+    "index.html": "/wings-cafe/index.html",
+    "main.179076f8.css.map": "/wings-cafe/static/css/main.179076f8.css.map",
+    "main.bbbaf237.js.map": "/wings-cafe/static/js/main.bbbaf237.js.map",
+    "453.670e15c7.chunk.js.map": "/wings-cafe/static/js/453.670e15c7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.179076f8.css",
+    "static/js/main.bbbaf237.js"
+  ]
+}
